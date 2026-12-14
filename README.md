@@ -40,7 +40,7 @@ marcados con el prefijo "Rep N:", y termina con merge en master y push.
 | Repetición | Fecha | Tiempo | Variación |
 |---|---|---|---|
 | Rep 1 | 14/12/2026 | 15 min | Ninguna |
-| Rep 2 | dd/mm/aaaa | xx min | Variable renombrada con Shift+F6 |
+| Rep 2 | 14/12/2026 | 15 min | Variable renombrada con Shift+F6 |
 | Rep 3 | dd/mm/aaaa | xx min | Navegación solo con teclado |
 
 Conclusión: (se completa tras la Rep 3)
