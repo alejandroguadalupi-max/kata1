@@ -41,9 +41,8 @@ marcados con el prefijo "Rep N:", y termina con merge en master y push.
 |---|---|---|---|
 | Rep 1 | 14/12/2026 | 15 min | Ninguna |
 | Rep 2 | 14/12/2026 | 15 min | Variable renombrada con Shift+F6 |
-| Rep 3 | dd/mm/aaaa | xx min | Navegación solo con teclado |
-
-Conclusión: (se completa tras la Rep 3)
+| Rep 3 | 14/12/2026 | 10 min | Navegación solo con teclado |
+Conclusión: en la última repetición tardé 10 minutos frente a los 15 de la primera, sobre todo gracias a las plantillas (psvm, sout) y a moverme entre clases con Ctrl+N y Ctrl+E sin usar el ratón.
 
 ## Vídeo
 
