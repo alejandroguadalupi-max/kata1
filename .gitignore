@@ -5,7 +5,11 @@ target/
 .kotlin
 *.jar
 *.class
-.zip
+*.war
+*.zip
+*.exe
+out/
+bin/
 
 ### IntelliJ IDEA ###
 .idea/modules.xml
